@@ -1,47 +1,67 @@
 {
-  "timestamp": 1797119025.7553773,
+  "timestamp": 1797162920.5537565,
   "demo": false,
   "conflicts": [
     {
       "name": "Russia-Ukraine War",
       "parties": [
-        "Russian Armed Forces",
-        "Ukrainian Armed Forces"
+        "Russia",
+        "Ukraine"
       ],
       "location": {
         "country": "Ukraine",
-        "region": "Donbas/Kyiv",
+        "region": "Donbas",
         "lat": 48.3794,
         "lng": 31.1656
       },
-      "status": "active",
-      "casualties": "Hundreds of thousands killed or wounded",
-      "summary": "Full-scale war continues following Russia's invasion, with recent developments including proposed Trump-backed holiday ceasefires, prisoner swaps, and targeted sabotage attacks in Kyiv.",
+      "status": "escalating",
+      "casualties": "Hundreds of thousands of military and civilian casualties",
+      "summary": "The full-scale war continues with intense fighting along frontlines and targeted strikes. Ukraine and Russia have signaled openness to potential Trump-backed ceasefire proposals and prisoner swaps.",
       "year_started": 2022,
-      "travel_alert": "Ukrainian airspace closed; major European airlines rerouting around Russian and Ukrainian airspace.",
+      "travel_alert": "Ukrainian airspace closed; European airspace restrictions in place near Russian and Ukrainian borders.",
       "id": 0,
-      "global_impact": "- **Commodity Prices**: Accelerated global inflation for agricultural commodities and energy, notably driving up European natural gas prices and global wheat benchmarks due to blocked Black Sea exports.\n- **Supply Chains**: Severed critical transit corridors and manufacturing supply lines across Eastern Europe, prompting widespread industrial restructuring and diversification away from Russian inputs.\n- **Transport Disruptions**: Imposed prolonged airspace closures across Russia, Ukraine, and much of Eastern Europe, forcing international commercial airlines to reroute long-haul Asia-Europe flights.\n- **Geopolitical Implications**: Triggered a historic realignment of European security architecture, the expansion of NATO, and the implementation of sweeping Western economic sanctions against Russia."
+      "global_impact": "- **Energy**: European natural gas and global oil markets experience sustained volatility due to Western sanctions on Russian exports and infrastructure targeting.\n- **Trade**: Black Sea grain corridors face persistent disruption, impacting agricultural exports and global food security, particularly in developing nations.\n- **Humanitarian**: Millions of Ukrainian refugees remain displaced across Europe, accompanied by extensive destruction of civilian infrastructure and housing.\n- **Geopolitical**: Relations between Russia and NATO remain severely strained, accelerating defense spending across Europe and deepening strategic alignments between Moscow, Beijing, and Tehran."
     },
     {
       "name": "Israel-Gaza War",
       "parties": [
-        "Israel Defense Forces",
+        "Israel",
         "Hamas",
         "Palestinian Islamic Jihad"
       ],
       "location": {
         "country": "Gaza Strip",
-        "region": "Gaza",
-        "lat": 31.5288,
-        "lng": 34.4384
+        "region": "Middle East",
+        "lat": 31.5,
+        "lng": 34.4667
       },
-      "status": "escalating",
-      "casualties": "Tens of thousands killed",
-      "summary": "Intense hostilities persist in the Gaza Strip amid political shifts in Israel, where newly appointed Prime Minister Gadi Eisenkot faces ongoing military operations and humanitarian crises.",
+      "status": "active",
+      "casualties": "Tens of thousands of Palestinian casualties, thousands of Israeli casualties",
+      "summary": "Ongoing military operations and air strikes continue across the Gaza Strip, bringing immense devastation. The political landscape in Israel shifted with Gadi Eisenkot taking over as prime minister.",
       "year_started": 2023,
-      "travel_alert": "Airlines frequently adjust schedules to Israel and surrounding region due to security risks.",
+      "travel_alert": "Airlines avoiding Israeli and surrounding airspace due to regional missile and drone threats.",
       "id": 1,
-      "global_impact": "- **Trade and Supply Chains**: Caused localized economic disruption in the Eastern Mediterranean and increased logistics costs for regional commerce, though broader global macroeconomic impacts remain contained.\n- **Shipping**: Prompted major shipping lines to divert vessels around the African Cape of Good Hope to avoid Red Sea escalations linked to regional proxies, significantly increasing transit times and freight rates.\n- **Humanitarian Consequences**: Resulted in a catastrophic humanitarian emergency in the Gaza Strip characterized by severe food insecurity, displacement, and the near-collapse of the local medical infrastructure.\n- **Geopolitical Implications**: Deepened diplomatic polarization across the Middle East and globally, complicating broader regional integration efforts and straining Western diplomatic alliances."
+      "global_impact": "- **Trade**: Regional economic output has contracted sharply, with tourism and commercial activities severely curtailed across Israel and the Palestinian territories.\n- **Transport**: Maritime operations in the eastern Mediterranean and adjacent trade routes face increased insurance premiums and operational caution.\n- **Humanitarian**: Severe civilian casualties, widespread destruction of housing and medical facilities, and acute shortages of food, water, and medicine affect the Gaza Strip.\n- **Geopolitical**: The conflict has escalated regional tensions involving neighboring states and proxy networks, complicating diplomatic alignments across the Middle East."
+    },
+    {
+      "name": "Sudanese Civil War",
+      "parties": [
+        "Sudanese Armed Forces (SAF)",
+        "Rapid Support Forces (RSF)"
+      ],
+      "location": {
+        "country": "Sudan",
+        "region": "Darfur and Khartoum",
+        "lat": 15.5007,
+        "lng": 32.5599
+      },
+      "status": "active",
+      "casualties": "Tens of thousands killed, millions displaced",
+      "summary": "Brutal conflict between the national army and the RSF continues to devastate the country, particularly the Darfur region where millions face extreme hunger, violence, and displacement into camps.",
+      "year_started": 2023,
+      "travel_alert": "Sudanese airspace closed to international commercial aviation.",
+      "id": 2,
+      "global_impact": "- **Commodity Prices**: Agricultural production and livestock exports from Sudan have collapsed, intensifying regional food price inflation and scarcity.\n- **Supply Chains**: Key domestic transit corridors are blocked, halting the export of Sudanese gum arabic and gold supplies.\n- **Humanitarian**: Widespread displacement has created one of the world's worst humanitarian crises, with millions facing famine and severe acute malnutrition, particularly in Darfur.\n- **Geopolitical**: Regional stability is threatened as the conflict strains neighboring countries in East and North Africa through refugee influxes and cross-border militia activities."
     },
     {
       "name": "Yemeni Civil War",
@@ -52,108 +72,88 @@
       ],
       "location": {
         "country": "Yemen",
-        "region": "Aden / Sana'a",
-        "lat": 15.5527,
-        "lng": 48.5164
+        "region": "Sana'a",
+        "lat": 15.3694,
+        "lng": 44.191
       },
       "status": "active",
-      "casualties": "Over 150,000 killed directly and indirectly",
-      "summary": "Active conflict continues between Houthi forces and the government, marked by recent drone attacks on coastguard headquarters in Aden and retaliatory airstrikes.",
+      "casualties": "Over 150,000 estimated casualties",
+      "summary": "Hostilities persist between the Iran-backed Houthi movement and coalition forces, with recent air strikes hitting a Houthi-controlled prison following Houthi cross-border attacks.",
       "year_started": 2014,
-      "travel_alert": "Yemeni airspace closed; shipping through the Red Sea faces severe Houthi attack risks, causing major global maritime rerouting.",
-      "id": 2,
-      "global_impact": "- **Commodity Prices**: Contributed to periodic volatility in global energy markets and insurance premiums for vessels transiting the Bab el-Mandeb strait.\n- **Shipping**: Forced global maritime operators to reroute vessels away from the Red Sea and Suez Canal, adding significant transit days and driving up container shipping costs worldwide.\n- **Humanitarian Consequences**: Exacerbated one of the world's worst humanitarian crises, leaving millions of Yemenis dependent on external aid amidst severe economic collapse and institutional decay.\n- **Geopolitical Implications**: Highlighted the strategic vulnerability of vital maritime chokepoints and drew direct military interventions from Western coalitions and regional powers."
+      "travel_alert": "Yemeni airspace closed; shipping through the Red Sea faces severe Houthi attack risks, forcing global maritime rerouting.",
+      "id": 3,
+      "global_impact": "- **Shipping**: Houthi drone and missile attacks in the Red Sea and Gulf of Aden have forced major container shipping lines to divert vessels around Africa, raising freight rates.\n- **Transport**: Transit times between Asia and Europe have increased significantly by 10 to 14 days due to Cape of Good Hope rerouting.\n- **Humanitarian**: Years of protracted conflict have left millions of Yemenis dependent on international aid, with widespread food insecurity and compromised health infrastructure.\n- **Geopolitical**: The militarization of critical maritime chokepoints has drawn direct military responses from Western coalitions and heightened tensions with Iran."
     },
     {
       "name": "Myanmar Civil War",
       "parties": [
-        "State Administration Council (Military)",
-        "People's Defence Force",
-        "Ethnic Armed Organisations"
+        "State Administration Council (Military Junta)",
+        "People's Defence Force (PDF)",
+        "Ethnic Armed Organisations (EAOs)"
       ],
       "location": {
         "country": "Myanmar",
-        "region": "Nationwide",
+        "region": "Shan State and Sagaing",
         "lat": 21.9162,
         "lng": 95.956
       },
       "status": "active",
-      "casualties": "Tens of thousands killed",
-      "summary": "The nationwide armed resistance against the military junta continues with intense fighting across multiple states, compounded by forced conscription and refugee displacement.",
+      "casualties": "Tens of thousands killed, millions displaced",
+      "summary": "Armed resistance groups and ethnic armies continue major offensives against the ruling military junta, capturing significant territory across multiple regions.",
       "year_started": 2021,
-      "travel_alert": "Foreign governments advise against all travel to Myanmar; international carriers avoid local airspace.",
-      "id": 3,
-      "global_impact": "- **Trade and Supply Chains**: Disrupted regional trade networks with China and ASEAN neighbors, severely impairing domestic manufacturing, agricultural production, and resource extraction.\n- **Transport Disruptions**: Caused frequent cancellations and operational restrictions for domestic and regional air routes due to active combat zones and infrastructure damage.\n- **Humanitarian Consequences**: Triggered massive internal displacement, acute food shortages, and a refugee crisis affecting neighboring countries, alongside systemic breakdowns in healthcare.\n- **Geopolitical Implications**: Isolated the military junta internationally, strained ASEAN's diplomatic consensus, and prompted major powers like China and India to balance economic interests with security concerns."
+      "travel_alert": "Airlines advised to exercise extreme caution; several international carriers avoid Myanmar airspace.",
+      "id": 4,
+      "global_impact": "- **Trade**: Border trade with neighboring China, Thailand, and India has experienced frequent closures and taxation by armed groups, disrupting regional commerce.\n- **Supply Chains**: Production of critical minerals, agricultural goods, and garments has been severely hampered by active combat zones and logistics failures.\n- **Humanitarian**: Hundreds of thousands of civilians have been internally displaced, facing acute shortages of medical care, food, and shelter amid ongoing airstrikes.\n- **Geopolitical**: The instability challenges ASEAN's diplomatic consensus and draws concerns from neighboring powers regarding refugee flows and border security."
     },
     {
-      "name": "Sudanese Civil War",
+      "name": "Kivu Conflict",
       "parties": [
-        "Sudanese Armed Forces",
-        "Rapid Support Forces"
+        "Democratic Republic of the Congo (FARDC)",
+        "M23 Rebels",
+        "Various Militia Groups",
+        "Rwanda (alleged support)"
       ],
       "location": {
-        "country": "Sudan",
-        "region": "Khartoum / Darfur",
-        "lat": 12.8628,
-        "lng": 30.2176
+        "country": "Democratic Republic of the Congo",
+        "region": "North Kivu",
+        "lat": -1.6559,
+        "lng": 29.2205
       },
       "status": "active",
-      "casualties": "Tens of thousands killed, millions displaced",
-      "summary": "Devastating urban warfare between the Sudanese army and the RSF continues to cause a catastrophic humanitarian and displacement crisis across the country.",
-      "year_started": 2023,
-      "travel_alert": "Sudanese airspace closed; regional transit heavily disrupted.",
-      "id": 4,
-      "global_impact": "- **Commodity Prices**: Disrupted global exports of gum arabic and agricultural products from East Africa, while straining regional trade balances in neighboring states.\n- **Transport Disruptions**: Severely impacted regional aviation and cross-border transport corridors connecting East and Central Africa through the Nile basin.\n- **Humanitarian Consequences**: Generated the world's largest displacement crisis with millions fleeing internal violence, accompanied by widespread famine, disease outbreaks, and systemic healthcare collapse.\n- **Geopolitical Implications**: Destabilized the broader Horn of Africa and Red Sea region, drawing competing diplomatic interventions from Gulf states, regional bodies, and Western nations."
+      "casualties": "Hundreds of thousands displaced, thousands killed in recent surges",
+      "summary": "M23 rebels and allied militias continue aggressive campaigns in eastern DRC, prompting severe humanitarian crises and regional tensions.",
+      "year_started": 2012,
+      "travel_alert": "Eastern DRC airspace restricted due to active anti-aircraft threats.",
+      "id": 5,
+      "global_impact": "- **Commodity Prices**: Local mining operations for coltan, cobalt, and gold face disruptions, though global supply chains have largely routed around immediate transit bottlenecks.\n- **Transport**: Overland trade routes connecting eastern DRC to Rwanda and Uganda experience periodic border closures and security delays.\n- **Humanitarian**: The resurgence of M23 has triggered massive displacement, worsening an already severe crisis characterized by widespread hunger and protection concerns.\n- **Geopolitical**: Diplomatic friction has escalated between the DRC and Rwanda over alleged state backing of militant factions, straining East African Community relations."
     },
     {
       "name": "Somali Civil War",
       "parties": [
-        "Federal Government of Somalia",
-        "African Union Mission",
+        "Somali Federal Government",
+        "African Union Mission in Somalia (ATMIS)",
         "Al-Shabaab"
       ],
       "location": {
         "country": "Somalia",
-        "region": "South-Central Somalia",
-        "lat": 5.1521,
-        "lng": 46.1996
+        "region": "Lower Shabelle and Jubaland",
+        "lat": 2.0469,
+        "lng": 45.3182
       },
       "status": "active",
-      "casualties": "Tens of thousands killed",
-      "summary": "Al-Shabaab continues an active insurgency against the Somali government and international peacekeepers, utilizing asymmetric warfare and bombings.",
-      "year_started": 2009,
-      "travel_alert": "Mogadishu airport operates under high security threats; several international airlines suspend flights.",
-      "id": 5,
-      "global_impact": "- **Trade and Supply Chains**: Impeded commercial trade and livestock exports across East Africa, limiting economic integration and private sector investment in Somalia.\n- **Transport Disruptions**: Caused intermittent closures and heightened security protocols at Mogadishu's international airport and key regional transport hubs.\n- **Humanitarian Consequences**: Worsened recurrent food insecurity and famine risks driven by overlapping climate shocks and active conflict, leaving millions in need of humanitarian assistance.\n- **Geopolitical Implications**: Maintained the necessity of long-term international peacekeeping missions and counter-terrorism partnerships involving the African Union and Western allies."
-    },
-    {
-      "name": "Syrian Civil War",
-      "parties": [
-        "Syrian Government",
-        "Syrian Democratic Forces",
-        "Hayat Tahrir al-Sham",
-        "Various Opposition Factions"
-      ],
-      "location": {
-        "country": "Syria",
-        "region": "Idlib / Aleppo / Northeast",
-        "lat": 34.8021,
-        "lng": 38.9968
-      },
-      "status": "active",
-      "casualties": "HUNDREDS of thousands killed",
-      "summary": "The multi-sided conflict remains active with intermittent clashes, airstrikes, and localized offensives across northern and eastern Syria.",
-      "year_started": 2011,
-      "travel_alert": "Syrian airspace largely closed to international commercial aviation.",
+      "casualties": "Tens of thousands killed over the decades",
+      "summary": "Al-Shabaab continues an Islamist insurgency against the UN-backed government, carrying out guerrilla attacks and bombings despite ongoing military offensives.",
+      "year_started": 1991,
+      "travel_alert": "Mogadishu airspace and surrounding flight paths face elevated security risks from insurgent attacks.",
       "id": 6,
-      "global_impact": "- **Trade and Supply Chains**: Crippled domestic commerce and destroyed industrial capacity, leaving the national economy heavily dependent on informal trade networks and external aid.\n- **Transport Disruptions**: Restricted Syrian airspace and disrupted cross-border transit routes with Turkey, Iraq, and Jordan.\n- **Humanitarian Consequences**: Produced millions of refugees and internally displaced persons, causing chronic poverty, malnutrition, and a near-total collapse of public services.\n- **Geopolitical Implications**: Entrenched a fragmented de facto partition of the country involving competing spheres of influence controlled by Russia, Turkey, Iran, and the United States."
+      "global_impact": "- **Trade**: Local economic activity and livestock trade in southern Somalia are heavily taxed and disrupted by Al-Shabaab's parallel governance and extortion.\n- **Transport**: Domestic air and road transport face high security risks, restricting movement between Mogadishu and regional economic hubs.\n- **Humanitarian**: Protracted conflict, compounded by climate shocks, has left millions in need of humanitarian assistance and caused recurrent displacement.\n- **Geopolitical**: Regional security relies heavily on the African Union peacekeeping mission, making long-term stability contingent on coordinated international counter-terrorism support."
     },
     {
       "name": "Sahel Islamist Insurgency",
       "parties": [
-        "Malian/Burkinabe/Nigerien Armed Forces",
-        "JNIM",
-        "Islamic State in the Greater Sahara"
+        "Junta Governments of Mali, Niger, and Burkina Faso",
+        "JNIM (Al-Qaeda affiliate)",
+        "Islamic State in the Greater Sahara (ISGS)"
       ],
       "location": {
         "country": "Mali",
@@ -162,41 +162,41 @@
         "lng": -3.9962
       },
       "status": "active",
-      "casualties": "Tens of thousands killed",
-      "summary": "Jihadi insurgencies affiliated with al-Qaeda and the Islamic State continue to control territory and clash with military juntas across Mali, Burkina Faso, and Niger.",
+      "casualties": "Tens of thousands killed, millions displaced",
+      "summary": "Jihadist groups affiliated with Al-Qaeda and ISIS continue sweeping insurgencies across Mali, Burkina Faso, and Niger, combating military juntas that have expelled Western forces.",
       "year_started": 2012,
-      "travel_alert": "Severe travel warnings issued for the broader Sahel region; numerous flight suspensions.",
+      "travel_alert": "Multiple airlines avoid airspace over Mali, Burkina Faso, and Niger due to surface-to-air threat risks.",
       "id": 7,
-      "global_impact": "- **Commodity Prices**: Affected regional agricultural output and livestock markets across the Sahel, exacerbating food inflation in West African states.\n- **Transport Disruptions**: Cut off vital overland trade and transport corridors linking coastal West African ports to landlocked Mali, Burkina Faso, and Niger.\n- **Humanitarian Consequences**: Accelerated a severe regional humanitarian crisis with rapid displacement, widespread food insecurity, and restricted access for aid organizations.\n- **Geopolitical Implications**: Triggered military coups, the expulsion of Western counter-terrorism forces, and a pivot toward alternative security partnerships, notably with Russia."
+      "global_impact": "- **Commodity Prices**: Agricultural production has plummeted across the central Sahel, driving up local food prices and regional food insecurity.\n- **Trade**: Regional commerce within the Economic Community of West African States (ECOWAS) has been impaired by border insecurity and shifting trade policies under military juntas.\n- **Humanitarian**: Millions face acute hunger and displacement as jihadist violence restricts aid access to rural communities in Mali, Burkina Faso, and Niger.\n- **Geopolitical**: The expulsion of French and Western military forces has led juntas to pivot toward alternative security partnerships, altering Western influence in West Africa."
     },
     {
-      "name": "Democratic Republic of the Congo Conflict",
+      "name": "Syrian Civil War",
       "parties": [
-        "FARDC",
-        "M23",
-        "ADF",
-        "Various Militia Groups"
+        "Syrian Government",
+        "Syrian Democratic Forces (SDF)",
+        "Hayat Tahrir al-Sham (HTS)",
+        "Turkish Armed Forces"
       ],
       "location": {
-        "country": "Democratic Republic of the Congo",
-        "region": "North Kivu",
-        "lat": -1.4043,
-        "lng": 28.3562
+        "country": "Syria",
+        "region": "Idlib and Northern Syria",
+        "lat": 34.8021,
+        "lng": 38.9968
       },
       "status": "active",
-      "casualties": "Hundreds of thousands killed over decades",
-      "summary": "Renewed and intense fighting between government forces and rebel groups, particularly M23 backed by external actors, causes massive displacement in eastern DRC.",
-      "year_started": 1996,
-      "travel_alert": "Eastern DRC airspace and roadways subject to sudden closures due to militant activity.",
+      "casualties": "Over 500,000 casualties",
+      "summary": "A multi-sided conflict involving the Syrian regime, opposition factions, Kurdish-led forces, and foreign militaries with sporadic clashes and airstrikes continuing across northern enclaves.",
+      "year_started": 2011,
+      "travel_alert": "Syrian airspace remains strictly closed to international commercial aviation.",
       "id": 8,
-      "global_impact": "- **Commodity Prices**: Disrupted global supplies of critical minerals, notably cobalt and coltan, increasing price volatility for high-tech manufacturing and electronics supply chains.\n- **Transport Disruptions**: Impeded cross-border logistics and transport corridors connecting eastern DRC with East African ports, delaying mineral exports.\n- **Humanitarian Consequences**: Caused extensive civilian displacement, high rates of sexual violence, and severe malnutrition in North Kivu amidst a paralyzed healthcare system.\n- **Geopolitical Implications**: Heightened diplomatic tensions between the DRC and Rwanda over alleged external support for M23 rebels, straining regional stability in the Great Lakes region."
+      "global_impact": "- **Trade**: Economic activity remains deeply depressed due to international sanctions, currency collapse, and the division of the country into separate zones of control.\n- **Transport**: Airstrikes and border closures frequently disrupt regional transit corridors and northern border crossings with Turkey.\n- **Humanitarian**: Long-term displacement affects millions internally and in neighboring countries, with basic public services largely collapsed across large swathes of territory.\n- **Geopolitical**: The conflict involves overlapping interventions by foreign powers including Turkey, Russia, Iran, and the United States, maintaining a volatile regional standoff."
     },
     {
       "name": "Boko Haram Insurgency",
       "parties": [
         "Nigerian Armed Forces",
         "Boko Haram",
-        "Islamic State West Africa Province"
+        "Islamic State West Africa Province (ISWAP)"
       ],
       "location": {
         "country": "Nigeria",
@@ -206,11 +206,178 @@
       },
       "status": "active",
       "casualties": "Over 35,000 killed",
-      "summary": "Islamist militant factions continue asymmetric attacks, ambushes, and suicide bombings against military and civilian targets in northeastern Nigeria and the Lake Chad basin.",
+      "summary": "Splintered factions of Boko Haram and ISWAP maintain a persistent insurgency in northeastern Nigeria and the Lake Chad basin, engaging in guerrilla raids and suicide bombings.",
       "year_started": 2009,
-      "travel_alert": "High risk warnings for northeastern Nigeria; local transport routes frequently targeted.",
+      "travel_alert": null,
       "id": 9,
-      "global_impact": "- **Trade and Supply Chains**: Severely restricted local agricultural and fishing economies around the Lake Chad basin, halting cross-border commerce between Nigeria, Niger, Chad, and Cameroon.\n- **Transport Disruptions**: Endangered commercial road transport and localized aviation networks across northeastern Nigeria, necessitating heavily escorted supply convoys.\n- **Humanitarian Consequences**: Displaced millions of civilians and created pockets of severe famine and acute malnutrition, compounded by restricted humanitarian access.\n- **Geopolitical Implications**: Prompted multinational security cooperation through the Multinational Joint Task Force, though domestic political pressures continue to complicate regional counter-insurgency efforts."
+      "global_impact": "- **Commodity Prices**: Agricultural and fishing economies around the Lake Chad basin have contracted due to persistent militant raids and restricted land access.\n- **Transport**: Commercial transport along key highways in northeastern Nigeria faces high risks of ambushes and improvised explosive device attacks.\n- **Humanitarian**: Insurgency-driven displacement has affected millions, creating severe food insecurity and challenges for humanitarian aid delivery in remote areas.\n- **Geopolitical**: The conflict spills across borders into Niger, Chad, and Cameroon, requiring coordinated multinational military responses through the Multinational Joint Task Force."
+    },
+    {
+      "name": "Colombian Internal Armed Conflict",
+      "parties": [
+        "Colombian Government",
+        "ELN",
+        "Dissident Factions of FARC",
+        "Clan del Golfo"
+      ],
+      "location": {
+        "country": "Colombia",
+        "region": "Catatumbo and Arauca",
+        "lat": 4.5709,
+        "lng": -74.2973
+      },
+      "status": "active",
+      "casualties": "Hundreds of thousands killed over decades",
+      "summary": "Despite peace deals with major groups, ongoing conflict persists involving left-wing guerrillas (ELN), FARC dissidents, and drug cartels fighting over territory and drug trafficking routes.",
+      "year_started": 1964,
+      "travel_alert": null,
+      "id": 10,
+      "global_impact": "- **Commodity Prices**: Drug trafficking profits and illegal mining operations fund armed groups, distorting local rural economies in cocaine-producing regions.\n- **Transport**: Rural road transport and commercial shipping in areas like Catatumbo experience frequent roadblocks and extortion by guerrillas and cartels.\n- **Humanitarian**: Indigenous and rural communities suffer forced displacement, confinement, and targeted violence by competing non-state armed groups.\n- **Geopolitical**: The protracted internal conflict occasionally strains diplomatic relations with neighboring Venezuela over border security and insurgent safe havens."
+    },
+    {
+      "name": "Mexican Drug War",
+      "parties": [
+        "Mexican Government",
+        "Sinaloa Cartel",
+        "Jalisco New Generation Cartel (CJNG)",
+        "Various Cartels"
+      ],
+      "location": {
+        "country": "Mexico",
+        "region": "Michoac\u00e1n and Sinaloa",
+        "lat": 23.6345,
+        "lng": -102.5528
+      },
+      "status": "active",
+      "casualties": "Over 100,000 missing, tens of thousands killed annually",
+      "summary": "Brutal turf wars between heavily armed drug cartels and state security forces continue to cause high levels of violence and territorial control disputes across multiple states.",
+      "year_started": 2006,
+      "travel_alert": null,
+      "id": 11,
+      "global_impact": "- **Trade**: Cross-border trade with the United States is periodically impacted by cartel violence, extortion of agricultural producers, and security checks at ports of entry.\n- **Supply Chains**: Manufacturing and agricultural supply chains in cartel-dominated states face disruptions from extortion, roadblocks, and localized violence.\n- **Humanitarian**: High rates of disappearances, forced displacement, and localized terror impact civilian populations, alongside increased migration pressures toward the northern border.\n- **Geopolitical**: Transnational drug trafficking networks sustain bilateral tensions with the United States regarding counter-narcotics strategies and border enforcement cooperation."
+    },
+    {
+      "name": "Balochistan Insurgency",
+      "parties": [
+        "Pakistani Armed Forces",
+        "Baloch Liberation Army (BLA)",
+        "Balochistan Liberation Front (BLF)"
+      ],
+      "location": {
+        "country": "Pakistan",
+        "region": "Balochistan",
+        "lat": 28.4922,
+        "lng": 65.0958
+      },
+      "status": "active",
+      "casualties": "Thousands of civilian, military, and insurgent casualties",
+      "summary": "Separatist militant groups in Pakistan's largest province continue attacks against state infrastructure, security forces, and Chinese-backed projects.",
+      "year_started": 2004,
+      "travel_alert": null,
+      "id": 12,
+      "global_impact": "- **Energy**: Infrastructure projects tied to the China-Pakistan Economic Corridor (CPEC), including energy pipelines and transport links, face targeted attacks by separatists.\n- **Transport**: Rail and highway links across Balochistan experience frequent sabotage, delaying domestic logistics and freight movement.\n- **Humanitarian**: Counter-insurgency operations and separatist violence have led to targeted human rights concerns and localized displacement in Pakistan's largest province.\n- **Geopolitical**: Security threats to Chinese nationals and investments in the region create diplomatic pressure on Islamabad from Beijing."
+    },
+    {
+      "name": "Tehrik-i-Taliban Pakistan (TTP) Insurgency",
+      "parties": [
+        "Pakistani Armed Forces",
+        "Tehrik-i-Taliban Pakistan (TTP)"
+      ],
+      "location": {
+        "country": "Pakistan",
+        "region": "Khyber Pakhtunkhwa",
+        "lat": 33.7,
+        "lng": 71.5
+      },
+      "status": "escalating",
+      "casualties": "Tens of thousands killed over decades",
+      "summary": "The TTP has intensified cross-border attacks and suicide bombings against Pakistani military and police personnel, straining relations with Afghanistan's Taliban administration.",
+      "year_started": 2007,
+      "travel_alert": null,
+      "id": 13,
+      "global_impact": "- **Trade**: Border commerce through key crossings with Afghanistan has experienced intermittent closures due to security friction and militant infiltration.\n- **Transport**: Domestic transport security in Khyber Pakhtunkhwa has deteriorated, affecting regional freight and passenger movement.\n- **Humanitarian**: Increased suicide bombings and militant attacks have displaced local populations and strained local medical infrastructure.\n- **Geopolitical**: Tensions have escalated between Islamabad and Afghanistan's Taliban administration over accusations that the TTP operates safely from Afghan soil."
+    },
+    {
+      "name": "Kashmir Insurgency",
+      "parties": [
+        "Indian Armed Forces",
+        "Jaish-e-Mohammed",
+        "Lashkar-e-Taiba"
+      ],
+      "location": {
+        "country": "India",
+        "region": "Jammu and Kashmir",
+        "lat": 33.7782,
+        "lng": 76.5762
+      },
+      "status": "active",
+      "casualties": "Tens of thousands killed",
+      "summary": "A decades-long separatist insurgency in the disputed region of Kashmir features ongoing counter-insurgency operations by Indian security forces against Pakistan-backed militants.",
+      "year_started": 1989,
+      "travel_alert": null,
+      "id": 14,
+      "global_impact": "- **Trade**: Tourism and local commercial sectors in Jammu and Kashmir experience periodic disruptions due to heightened security measures and insurgency-related incidents.\n- **Transport**: Rail and road infrastructure connecting the region face strict security checkpoints and occasional disruptions from militant activity.\n- **Humanitarian**: Heavy security presence and counter-insurgency operations impact civilian daily life and civil liberties in the disputed territory.\n- **Geopolitical**: The territorial dispute remains a primary flashpoint between nuclear-armed rivals India and Pakistan, precluding broader regional economic integration."
+    },
+    {
+      "name": "Naxalite-Maoist Insurgency",
+      "parties": [
+        "Indian Armed Forces",
+        "Communist Party of India (Maoist)"
+      ],
+      "location": {
+        "country": "India",
+        "region": "Chhattisgarh and Jharkhand",
+        "lat": 19.0,
+        "lng": 81.6
+      },
+      "status": "de-escalating",
+      "casualties": "Over 10,000 killed",
+      "summary": "Maoist insurgents continue a low-intensity agrarian guerrilla war against the Indian state, though government security offensives have significantly reduced their territorial footprint.",
+      "year_started": 1967,
+      "travel_alert": null,
+      "id": 15,
+      "global_impact": "- **Commodity Prices**: Local mineral extraction and forest produce trade in central India have stabilized as the Maoist insurgency's territorial footprint contracts.\n- **Transport**: Railway lines and remote road networks in Chhattisgarh and Jharkhand experience fewer disruptions following successful government security offensives.\n- **Humanitarian**: Decades of low-intensity conflict have left impoverished tribal communities vulnerable, though state-led development initiatives are gradually expanding.\n- **Geopolitical**: The conflict is largely contained as an internal security matter for India, with minimal direct external economic or geopolitical spillovers."
+    },
+    {
+      "name": "Libyan Civil War (Post-2014)",
+      "parties": [
+        "Government of National Unity (GNU)",
+        "Libyan National Army (LNA)"
+      ],
+      "location": {
+        "country": "Libya",
+        "region": "Tripoli and Sirte",
+        "lat": 26.3351,
+        "lng": 17.2283
+      },
+      "status": "ceasefire",
+      "casualties": "Thousands killed",
+      "summary": "While a formal nationwide ceasefire has largely held, the country remains politically fractured between rival administrations backed by foreign powers, with occasional localized armed skirmishes.",
+      "year_started": 2014,
+      "travel_alert": null,
+      "id": 16,
+      "global_impact": "- **Energy**: Oil production and export facilities in Libya experience occasional operational interruptions or blockades tied to political disputes over revenue distribution.\n- **Transport**: Airspace restrictions and periodic armed clashes around transport hubs complicate domestic and international aviation.\n- **Humanitarian**: Migrants and refugees transiting Libya face severe protection risks, arbitrary detention, and exploitation amid fractured governance.\n- **Geopolitical**: The institutional division between rival administrations is sustained by competing foreign interventions, keeping North African and Mediterranean stability precarious."
+    },
+    {
+      "name": "Haitian Gang War",
+      "parties": [
+        "Haitian National Police",
+        "Multinational Security Support Mission",
+        "Viv Ansanm Gang Coalition"
+      ],
+      "location": {
+        "country": "Haiti",
+        "region": "Port-au-Prince",
+        "lat": 18.5944,
+        "lng": -72.3074
+      },
+      "status": "active",
+      "casualties": "Thousands killed and kidnapped annually",
+      "summary": "Powerful armed gangs control vast portions of the capital Port-au-Prince, fighting police and international security forces while inflicting extreme violence and displacement on civilians.",
+      "year_started": 2020,
+      "travel_alert": "Major international carriers have suspended flights to Port-au-Prince due to gunfire hitting aircraft.",
+      "id": 17,
+      "global_impact": "- **Trade**: Import and export operations through Port-au-Prince are severely constrained by gang blockades, raising the cost of basic goods and fuel.\n- **Transport**: International commercial flights to Haiti have faced prolonged suspensions due to security threats and gunfire targeting aircraft.\n- **Humanitarian**: Widespread gang violence has internally displaced hundreds of thousands of people, causing extreme food insecurity and a near-collapse of the healthcare system.\n- **Geopolitical**: The crisis has necessitated multinational security deployments and regional diplomatic intervention led by CARICOM and the United Nations to restore public order."
     }
   ]
 }
