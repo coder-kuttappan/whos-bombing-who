@@ -33,7 +33,21 @@ DEMO_MODE = not API_KEY or API_KEY == "your-key-here"
 
 if not DEMO_MODE:
     from google import genai
-    client = genai.Client(api_key=API_KEY)
+    from google.genai import types
+    # Gemini sometimes answers 503 "model is experiencing high demand" (or 429).
+    # Use the SDK's own retry with exponential backoff instead of failing the run:
+    # up to 5 attempts, waiting roughly 10s, 20s, 40s, 80s (capped at 120s).
+    client = genai.Client(
+        api_key=API_KEY,
+        http_options=types.HttpOptions(
+            retry_options=types.HttpRetryOptions(
+                attempts=5,
+                initial_delay=10.0,
+                max_delay=120.0,
+                http_status_codes=[408, 429, 500, 502, 503, 504],
+            )
+        ),
+    )
 
 RSS_FEEDS = [
     "https://feeds.bbci.co.uk/news/world/rss.xml",
