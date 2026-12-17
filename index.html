@@ -717,9 +717,23 @@
     L.control.zoom({ position: 'bottomleft' }).addTo(map);
     // Basemap: OpenFreeMap's dark vector style. Free, no API key, no account.
     // (CARTO's raster tiles started requiring a key in Sept 2026 and watermarked the map.)
-    L.maplibreGL({
+    const basemap = L.maplibreGL({
         style: 'https://tiles.openfreemap.org/styles/dark',
     }).addTo(map);
+
+    // Quieter labels: English names only (the style shows English + local script),
+    // and state/province names only once zoomed in to country level.
+    const glMap = basemap.getMaplibreMap();
+    function tidyLabels() {
+        const englishName = ['coalesce', ['get', 'name:en'], ['get', 'name:latin'], ['get', 'name']];
+        for (const layer of glMap.getStyle().layers) {
+            if (layer.type !== 'symbol' || !glMap.getLayoutProperty(layer.id, 'text-field')) continue;
+            if (layer.id === 'highway_name_motorway') continue; // road numbers, not names
+            glMap.setLayoutProperty(layer.id, 'text-field', englishName);
+        }
+        if (glMap.getLayer('place_state')) glMap.setLayerZoomRange('place_state', 5, 24);
+    }
+    if (glMap.isStyleLoaded()) tidyLabels(); else glMap.once('load', tidyLabels);
 
     let markers = [];
     let arcLines = [];
