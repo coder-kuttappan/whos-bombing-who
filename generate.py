@@ -291,9 +291,12 @@ def generate():
         conflicts = extract_conflicts(articles)
         print(f"Extracted {len(conflicts)} conflicts")
 
-        if conflicts:
-            print("Generating global impact analysis...")
-            generate_global_impacts(conflicts)
+        if not conflicts:
+            # Stop here so the site keeps the last good map instead of an empty one
+            raise SystemExit("No conflicts extracted; leaving conflicts.json unchanged")
+
+        print("Generating global impact analysis...")
+        generate_global_impacts(conflicts)
 
         data = {
             "timestamp": time.time(),
